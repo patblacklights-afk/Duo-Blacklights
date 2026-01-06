@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Duo Blacklights | Groupe musical</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #0a0a0a;
+      color: #f2f2f2;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #6a00ff, #ff0080);
+      text-align: center;
+      padding: 70px 20px;
+    }
+    header h1 {
+      font-size: 3em;
+      margin: 0;
+      letter-spacing: 3px;
+    }
+    header p { font-size: 1.2em; }
+    nav {
+      background: #111;
+      text-align: center;
+      padding: 12px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    nav a {
+      color: #f2f2f2;
+      margin: 0 12px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover { color: #ff0080; }
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h2 {
+      text-align: center;
+      color: #ff0080;
+      margin-bottom: 40px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #1a1a1a;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 0 15px rgba(255,0,128,0.25);
+    }
+    audio, iframe {
+      width: 100%;
+      margin-top: 10px;
+      border-radius: 8px;
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 0 15px rgba(106,0,255,0.3);
+    }
+    .links a {
+      display: block;
+      color: #ff0080;
+      text-decoration: none;
+      margin: 8px 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    th, td {
+      border: 1px solid #333;
+      padding: 12px;
+      text-align: center;
+    }
+    th {
+      background: #ff0080;
+      color: #fff;
+    }
+    footer {
+      background: #111;
+      text-align: center;
+      padding: 30px 20px;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Duo Blacklights</h1>
+  <p>Musique live • Années 80 à nos jours • Pyrénées-Atlantiques</p>
+</header>
+
+<nav>
+  <a href="#presentation">Présentation</a>
+  <a href="#prestations">Prestations</a>
+  <a href="#concerts">Concerts</a>
+  <a href="#musique">Musiques</a>
+  <a href="#videos">Vidéos</a>
+  <a href="#galerie">Photos</a>
+  <a href="#liens">Liens</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="presentation">
+  <h2>Présentation</h2>
+  <p>
+    <strong>Duo Blacklights</strong> est un groupe musical proposant un répertoire
+    festif et dansant des <strong>années 80 à nos jours</strong>. Ambiance rétro, pop,
+    new wave et hits actuels pour tous vos événements.
+  </p>
+</section>
+
+<section id="prestations">
+  <h2>Prestations</h2>
+  <div class="grid">
+    <div class="card">🍷 Apéritifs & vins d'honneur</div>
+    <div class="card">💍 Mariages</div>
+    <div class="card">🎉 Fêtes de villages</div>
+    <div class="card">🍺 Bars</div>
+    <div class="card">🎶 Soirées privées</div>
+  </div>
+</section>
+
+<section id="concerts">
+  <h2>Dates de concerts</h2>
+  <div class="card">
+    <table>
+      <tr>
+        <th>Date</th>
+        <th>Lieu</th>
+        <th>Ville</th>
+        <th>Événement</th>
+      </tr>
+      <tr>
+        <td>12/07/2026</td>
+        <td>Place du village</td>
+        <td>Pau</td>
+        <td>Fête locale</td>
+      </tr>
+      <tr>
+        <td>25/08/2026</td>
+        <td>Bar Le Central</td>
+        <td>Bayonne</td>
+        <td>Concert live</td>
+      </tr>
+    </table>
+  </div>
+</section>
+
+<section id="musique">
+  <h2>Nos musiques</h2>
+  <div class="grid">
+    <div class="card">
+      <strong>Titre 1</strong>
+      <audio controls>
+        <source src="musique/titre1.mp3" type="audio/mpeg">
+      </audio>
+    </div>
+    <div class="card">
+      <strong>Titre 2</strong>
+      <audio controls>
+        <source src="musique/titre2.mp3" type="audio/mpeg">
+      </audio>
+    </div>
+  </div>
+</section>
+
+<section id="videos">
+  <h2>Vidéos</h2>
+  <div class="grid">
+    <div class="card">
+      <iframe src="https://www.youtube.com/embed/VIDEO_ID" allowfullscreen></iframe>
+    </div>
+    <div class="card">
+      <iframe src="https://www.youtube.com/embed/VIDEO_ID" allowfullscreen></iframe>
+    </div>
+  </div>
+</section>
+
+<section id="galerie">
+  <h2>Galerie photos</h2>
+  <div class="grid gallery">
+    <img src="images/photo1.jpg" alt="Duo Blacklights concert">
+    <img src="images/photo2.jpg" alt="Duo Blacklights scène">
+    <img src="images/photo3.jpg" alt="Duo Blacklights live">
+  </div>
+</section>
+
+<section id="liens">
+  <h2>Liens</h2>
+  <div class="card links">
+    <a href="https://www.facebook.com" target="_blank">Facebook</a>
+    <a href="https://www.instagram.com" target="_blank">Instagram</a>
+    <a href="https://www.youtube.com" target="_blank">YouTube</a>
+    <a href="https://www.soundcloud.com" target="_blank">SoundCloud</a>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact & Booking</h2>
+  <p style="text-align:center; font-size:1.1em;">
+    📍 Pyrénées-Atlantiques<br><br>
+    📞 <strong>06 19 38 88 04</strong><br><br>
+    📧 <a href="mailto:patblacklights@gmail.com" style="color:#ff0080;">patblacklights@gmail.com</a><br><br>
+    Apéritifs, mariages, fêtes de villages, bars et soirées privées
+  </p>
+</section>
+
+<footer>
+  <p>© 2026 Duo Blacklights – Tous droits réservés</p>
+</footer>
+
+</body>
+</html>
